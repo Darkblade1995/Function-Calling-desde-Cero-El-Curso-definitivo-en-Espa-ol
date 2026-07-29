@@ -1,0 +1,83 @@
+22:09:46 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+22:09:47 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+22:11:18 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+22:11:55 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+22:17:12 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+22:18:53 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+22:18:53 | INFO | tools | get_weather llamada con city=Barranquilla
+22:18:54 | INFO | httpx | HTTP Request: GET https://wttr.in/Barranquilla?format=j1 "HTTP/1.1 200 OK"
+22:18:55 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+22:19:34 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+22:19:34 | INFO | tools | consultar_clima_avanzado llamada con query_params={'country': 'Rusia'}, usuario_id=user_premium
+22:19:35 | INFO | httpx | HTTP Request: GET https://api.open-meteo.com/v1/forecast?country=Rusia "HTTP/1.1 200 OK"
+22:19:35 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+22:20:06 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+22:20:07 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+22:20:48 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+22:20:48 | INFO | tools | get_weather llamada con city=Barranquilla
+22:20:48 | INFO | httpx | HTTP Request: GET https://wttr.in/Barranquilla?format=j1 "HTTP/1.1 200 OK"
+22:20:49 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+22:32:11 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+22:32:11 | INFO | tools | get_weather llamada con city=Manizales
+22:32:12 | INFO | httpx | HTTP Request: GET https://wttr.in/Manizales?format=j1 "HTTP/1.1 200 OK"
+22:32:13 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+22:39:39 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+22:39:40 | INFO | tools | get_weather llamada con city=Barranquilla
+22:39:40 | INFO | httpx | HTTP Request: GET https://wttr.in/Barranquilla?format=j1 "HTTP/1.1 200 OK"
+22:39:41 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+22:41:35 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+22:41:35 | INFO | tools | get_exchange_rate llamada con base=USD targets=['EUR', 'GBP', 'JPY', 'MXN', 'COP'] date=None -> endopoint=latest
+22:41:36 | INFO | httpx | HTTP Request: GET https://api.frankfurter.dev/v1/latest?base=USD&currencies=EUR%2CGBP%2CJPY%2CMXN%2CCOP "HTTP/1.1 200 OK"
+22:41:36 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+22:43:13 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+22:43:13 | INFO | tools | get_exchange_rate llamada con base=EUR targets=['USD'] date=2025-01-01 -> endopoint=2025-01-01
+22:43:14 | INFO | httpx | HTTP Request: GET https://api.frankfurter.dev/v1/2025-01-01?base=EUR&currencies=USD "HTTP/1.1 200 OK"
+22:43:15 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+22:43:55 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+22:43:55 | INFO | tools | get_exchange_rate llamada con base=EUR targets=['USD'] date=2025-01-25 -> endopoint=2025-01-25
+22:43:55 | INFO | httpx | HTTP Request: GET https://api.frankfurter.dev/v1/2025-01-25?base=EUR&currencies=USD "HTTP/1.1 200 OK"
+22:43:56 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+23:01:13 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+23:01:13 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+23:01:21 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+23:01:21 | INFO | tools | get_crypto_price llamada con coins=['bitcoin', 'ethereum', 'solana'] ids=bitcoin,ethereum,solana
+23:01:22 | INFO | httpx | HTTP Request: GET https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Cethereum%2Csolana&vs_currencies=usd "HTTP/1.1 200 OK"
+23:01:22 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+23:02:33 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+23:02:33 | INFO | tools | get_crypto_price llamada con coins=['bitcoin', 'ethereum', 'solana'] ids=bitcoin,ethereum,solana
+23:02:33 | INFO | httpx | HTTP Request: GET https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Cethereum%2Csolana&vs_currencies=usd "HTTP/1.1 200 OK"
+23:02:33 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+23:05:20 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+23:05:21 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+23:06:06 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+23:06:07 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+23:07:02 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+23:07:02 | INFO | tools | get_crypto_price llamada con coins=['bitcoin', 'ethereum', 'solana'] ids=bitcoin,ethereum,solana
+23:07:02 | INFO | httpx | HTTP Request: GET https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Cethereum%2Csolana&vs_currencies=usd "HTTP/1.1 200 OK"
+23:07:03 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+23:08:20 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+23:08:20 | INFO | tools | get_superhero_info llamada con name=Batman, secciones=['powerstats'], publisher=None, alignment=None
+23:08:20 | INFO | httpx | HTTP Request: GET https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/all.json "HTTP/1.1 200 OK"
+23:08:21 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+23:10:59 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+23:10:59 | INFO | tools | get_superhero_info llamada con name=Joker, secciones=None, publisher=DC Comics, alignment=None
+23:10:59 | INFO | httpx | HTTP Request: GET https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/all.json "HTTP/1.1 200 OK"
+23:11:01 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+23:13:50 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+23:13:50 | INFO | tools | get_weather llamada con city=Miami
+23:13:50 | INFO | tools | get_weather llamada con city=Bogota
+23:13:50 | INFO | tools | get_weather llamada con city=Paris
+23:13:51 | INFO | httpx | HTTP Request: GET https://wttr.in/Paris?format=j1 "HTTP/1.1 200 OK"
+23:13:51 | INFO | httpx | HTTP Request: GET https://wttr.in/Bogota?format=j1 "HTTP/1.1 200 OK"
+23:13:51 | INFO | httpx | HTTP Request: GET https://wttr.in/Miami?format=j1 "HTTP/1.1 200 OK"
+23:13:51 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+23:16:36 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+23:16:36 | INFO | tools | get_crypto_price llamada con coins=['bitcoin'] ids=bitcoin
+23:16:36 | INFO | tools | get_weather llamada con city=Barranquilla
+23:16:36 | INFO | httpx | HTTP Request: GET https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd "HTTP/1.1 200 OK"
+23:16:36 | INFO | httpx | HTTP Request: GET https://wttr.in/Barranquilla?format=j1 "HTTP/1.1 200 OK"
+23:16:37 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+23:50:01 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+23:50:01 | INFO | tools | consultar_clima_avanzado llamada con query_params={'hourly': 'temperature_2m,windspeed_10m', 'latitude': 4.71, 'longitude': -74.07}, usuario_id=user_premium
+23:50:02 | INFO | httpx | HTTP Request: GET https://api.open-meteo.com/v1/forecast?hourly=temperature_2m%2Cwindspeed_10m&latitude=4.71&longitude=-74.07 "HTTP/1.1 200 OK"
+23:50:04 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
